@@ -1,5 +1,4 @@
-## DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE GENERACIÓN DE NUBE DE PUNTOS MEDIANTE EL EMPLEO DE FUSIÓN SENSORIAL
-### **Descripción del proyecto:**
+## **Descripción del proyecto:**
 
 Este proyecto tiene como finalidad el diseño e implementación de un sistema que genere una nube de puntos de un espacio u objeto cuya ubicación es especificada por teclado o mediante gestos, esto empleando fusión sensorial. Para ello, se dispone de un sensor de ultrasonido y un sensor de infrarrojo que se situarán en una base rotatoria con dos grados de libertad de movimiento, lo cual permitirá un amplio campo de visión a los sensores. El ultrasonido y el infrarrojo serán colocados en el mismo plano, con una separación conocida entre ellos,  y de esta forma construir un resultado más preciso a partir de los datos obtenidos tomando en cuenta las virtudes de cada sensor. Para la percepción del ángulo al que apuntan los sensores, se realiza la calibración de la base  rotatoria y sus servos motores. Finalmente, utilizando la transformación de coordenadas esféricas a cartesianas se puede visualizar en una aplicación de alto nivel la nube de puntos resultante.
 
