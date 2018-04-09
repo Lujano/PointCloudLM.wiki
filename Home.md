@@ -1,3 +1,5 @@
+## Diseño e Implementación de un Sistema de generación de Nube de Puntos mediante el empleo de Fusión Sensorial
+
 [Justificación](#justificación)
 
 [Objetivo General](#objetivo-general)
@@ -13,7 +15,7 @@ Este proyecto tiene como finalidad el diseño e implementación de un sistema qu
 Una nube de puntos es la representación geométrica con exactitud de la realidad física de un espacio u objeto compuesta por millones de puntos posicionados tridimensionalmente. Este producto brinda grandes facilidades en el análisis, estudio, investigación y planificación en áreas como la arquitectura, arqueología, estudio de escenarios, impresión de piezas 3D y su diseño, aplicaciones en realidad virtual, ingeniería y documentación de escenarios tales como culturales o escenas de crimen. Para llevar a cabo esta tarea se hará uso de fusión sensorial, ya que las medidas obtenidas por sensores individuales están limitadas a la precisión de dichos sensores, por lo cual, al emplear un mayor número de sensores del mismo tipo se obtendrán resultados de mayor precisión al unir estos datos. Es por esto, que se hará uso de un sensor infrarrojo para realizar medidas comprendidas de 10 cm a 48 cm, que serán complementadas con los datos obtenidos a través de un sensor ultrasonido cuyo rango eficaz es hasta los 3m. Para llevar a cabo un escaneo completo de un espacio cerrado, se realizará el montaje de estos sensores sobre una base giratoria con dos grados de libertad de movimiento, guiñeo y cabeceo. Se hará uso de pulsadores como sensores digitales que indiquen el inicio de la adquisición de datos a través de un sensor u otro. El resultado obtenido podrá ser observado en una interfaz gráfica asociada a este sistema.
 	Cabe destacar, que los sensores de ultrasonido e infrarrojo a utilizar son de bajo costo, por lo cual tienen sus limitaciones individuales, sin embargo, al hacer uso de fusión sensorial se podrán complementar las virtudes de dichos sensores y generar resultados de mayor calidad.
 
-[Home](#descripción-del-proyecto)
+[Home](#diseño-e-implementación-de-un-sistema-de-generación-de-nube-de-puntos-mediante-el-empleo-de-fusión-sensorial)
 
 ### **Objetivo General:**
 
