@@ -21,7 +21,7 @@ Una nube de puntos es la representación geométrica con exactitud de la realida
 
 Diseñar e implementar un sistema de generación de nubes de puntos de un entorno cerrado haciendo uso de un sensor infrarrojo y de ultrasonido.
 
-[Home](#descripción-del-proyecto)
+[Home](#diseño-e-implementación-de-un-sistema-de-generación-de-nube-de-puntos-mediante-el-empleo-de-fusión-sensorial)
 
 ### Objetivos específicos:
 
@@ -52,4 +52,4 @@ Diseñar e implementar un sistema de generación de nubes de puntos de un entorn
 
   10.Visualizar en tiempo real las nubes de puntos generadas utilizando una aplicación de alto nivel
 
-[Home](#descripción-del-proyecto)
+[Home](#diseño-e-implementación-de-un-sistema-de-generación-de-nube-de-puntos-mediante-el-empleo-de-fusión-sensorial)
