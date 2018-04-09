@@ -1,0 +1,3 @@
+# Descripcion
+[ok descripcion](https://github.com/Lujano/PointCloudLM/wiki/DISE%C3%91O-E-IMPLEMENTACI%C3%93N-DE-UN-SISTEMA-DE-GENERACI%C3%93N-DE-NUBE-DE-PUNTOS-MEDIANTE-EL-EMPLEO-DE-FUSI%C3%93N-SENSORIAL)
+# Hardware
