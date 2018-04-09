@@ -1,4 +1,4 @@
-[Ruido (Refrescamiento)](#ruido-por-refrescamiento)<br>[Ruido (ServoMotores)](#ruido-por-servo-motores)<br>[Ruido (ambos),](#ruido-por-servo-motores-y-refrescamiento)<br>[Espectro de la señal](#espectro-de-la-señal-de-medición)<br>[Filtro implementado](#filtro-implementado)<br>
+[Ruido (Refrescamiento)](#ruido-por-refrescamiento)<br>[Ruido (ServoMotores)](#ruido-por-servo-motores)<br>[Ruido (ambos),](#ruido-por-servo-motores-y-refrescamiento)<br>[Espectro de la señal](#espectro-de-la-señal-de-medición)<br>[Filtro implementado](#filtro-implementado)<br>[Resultado](#señal-filtrada)<br>
 ## Acondicionamiento de señales analógicas
  
 ### **Acondicionamiento sensor infrarrojo**
@@ -62,8 +62,10 @@ se diseña el filtro con los siguientes valores de componentes
 el cual se aproxima al valor 0.707 correspondiente a un filtro Butterworth de segundo orden.
 
 A continuación, se muestra la señal un vez filtrada
+### Señal Filtrada
 
 ![](https://github.com/Lujano/PointCloudLM/blob/master/Informe/Filtro/Filtro.jpg)
+<br>[Home](#acondicionamiento-de-señales-analógicas)<br>
 
 Al verificar el funcionamiento del filtro, se pudo notar en las especificaciones del LM324, que la salida máxima posible sin saturar es de 3.7V cuando la alimentación es de 5V, y dicho valor puede representar un riesgo para la tarjeta DEMOQE128, por lo cual fue necesaria la implementación de un circuito de seguridad que consta de un diodo Zener con valor máximo de 3V y una resistencia de protección de 100Ω. La configuración utilizada es mostrada a continuación:
 
