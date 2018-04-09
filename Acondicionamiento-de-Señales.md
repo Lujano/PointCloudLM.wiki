@@ -60,6 +60,7 @@ se diseña el filtro con los siguientes valores de componentes
 ![](https://github.com/Lujano/PointCloudLM/blob/master/Informe/Filtro/Q3.jpg)
 
 el cual se aproxima al valor 0.707 correspondiente a un filtro Butterworth de segundo orden.
+<br>[Home](#acondicionamiento-de-señales-analógicas)<br>
 
 A continuación, se muestra la señal un vez filtrada
 ### Señal Filtrada
