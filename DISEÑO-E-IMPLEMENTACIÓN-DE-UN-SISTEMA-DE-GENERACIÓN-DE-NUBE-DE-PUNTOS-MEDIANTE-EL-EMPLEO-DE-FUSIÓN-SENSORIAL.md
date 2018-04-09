@@ -1,8 +1,12 @@
+[Justificación,](#justificación)
+[Objetivo General,](#objetivo-general)
+[Objetivos específicos,](#objetivos-específicos)
+
 ## **Descripción del proyecto:**
 
 Este proyecto tiene como finalidad el diseño e implementación de un sistema que genere una nube de puntos de un espacio u objeto cuya ubicación es especificada por teclado o mediante gestos, esto empleando fusión sensorial. Para ello, se dispone de un sensor de ultrasonido y un sensor de infrarrojo que se situarán en una base rotatoria con dos grados de libertad de movimiento, lo cual permitirá un amplio campo de visión a los sensores. El ultrasonido y el infrarrojo serán colocados en el mismo plano, con una separación conocida entre ellos,  y de esta forma construir un resultado más preciso a partir de los datos obtenidos tomando en cuenta las virtudes de cada sensor. Para la percepción del ángulo al que apuntan los sensores, se realiza la calibración de la base  rotatoria y sus servos motores. Finalmente, utilizando la transformación de coordenadas esféricas a cartesianas se puede visualizar en una aplicación de alto nivel la nube de puntos resultante.
-[create an anchor](#Objetivos-específicos)
-### **Justificación:**
+
+### Justificación:
 
 Una nube de puntos es la representación geométrica con exactitud de la realidad física de un espacio u objeto compuesta por millones de puntos posicionados tridimensionalmente. Este producto brinda grandes facilidades en el análisis, estudio, investigación y planificación en áreas como la arquitectura, arqueología, estudio de escenarios, impresión de piezas 3D y su diseño, aplicaciones en realidad virtual, ingeniería y documentación de escenarios tales como culturales o escenas de crimen. Para llevar a cabo esta tarea se hará uso de fusión sensorial, ya que las medidas obtenidas por sensores individuales están limitadas a la precisión de dichos sensores, por lo cual, al emplear un mayor número de sensores del mismo tipo se obtendrán resultados de mayor precisión al unir estos datos. Es por esto, que se hará uso de un sensor infrarrojo para realizar medidas comprendidas de 10 cm a 48 cm, que serán complementadas con los datos obtenidos a través de un sensor ultrasonido cuyo rango eficaz es hasta los 3m. Para llevar a cabo un escaneo completo de un espacio cerrado, se realizará el montaje de estos sensores sobre una base giratoria con dos grados de libertad de movimiento, guiñeo y cabeceo. Se hará uso de pulsadores como sensores digitales que indiquen el inicio de la adquisición de datos a través de un sensor u otro. El resultado obtenido podrá ser observado en una interfaz gráfica asociada a este sistema.
 	Cabe destacar, que los sensores de ultrasonido e infrarrojo a utilizar son de bajo costo, por lo cual tienen sus limitaciones individuales, sin embargo, al hacer uso de fusión sensorial se podrán complementar las virtudes de dichos sensores y generar resultados de mayor calidad.
@@ -11,10 +15,9 @@ Una nube de puntos es la representación geométrica con exactitud de la realida
 
 Diseñar e implementar un sistema de generación de nubes de puntos de un entorno cerrado haciendo uso de un sensor infrarrojo y de ultrasonido.
 
+[Home](#descripción-del-proyecto)
 
- 
-
-### **Objetivos específicos:**
+### Objetivos específicos:
 
   1.Adquirir, acondicionar y procesar las señales analógicas enviadas por el sensor de infrarrojo para la determinación 
     de  las  distancias de los objetos relativas al sensor infrarrojo.
